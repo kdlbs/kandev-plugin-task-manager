@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.0] - 2026-12-29
+
+### Changed
+
+- fix: address SDK migration packaging review findings (584f65e)
+- docs: record standalone and minimum-host migration validation (905a3b0)
+- fix: verify release identity in reserialized package manifests (ab09f83)
+- build: migrate task manager to public plugin SDK v0.1.0 (7e5826a)
+
+
 ## [0.2.0] - 2026-10-05
 
 ### Changed

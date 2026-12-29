@@ -1,7 +1,7 @@
 .PHONY: build test test-backend test-ui test-package-verifier test-release-version test-harness-server test-harness smoke-package live fmt check-format vet sdk-check package package-host verify-package verify-package-host package-file clean
 
 BIN := bin/kandev-plugin-task-manager
-VERSION := 0.2.0
+VERSION := 0.3.0
 STAGE := .build/stage
 PKG_OUT := kandev-plugin-task-manager-$(VERSION).tar.gz
 # Packaging only: backend-owned plugin-pack at .kandev-tools-ref.
